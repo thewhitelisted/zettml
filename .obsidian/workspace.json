@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-Zettels/Backpropagation.md",
+                "file": "00-Inbox/backpropogation, reverse-mode autodiff.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Backpropagation"
+              "title": "backpropogation, reverse-mode autodiff"
             }
           }
         ]
@@ -191,7 +191,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "02-Zettels/Backpropagation.md",
+                "file": "01-Maps/MOC - Machine Learning for Granite.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -230,9 +230,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5191c3cd95af85f4",
+  "active": "de5f030a95793e25",
   "lastOpenFiles": [
     "00-Inbox/backpropogation, reverse-mode autodiff.md",
+    "00-Inbox/sgd, momentum, adam.md",
+    "README.md",
     "02-Zettels/Backpropagation.md",
     "01-Maps/MOC - Machine Learning for Granite.md",
     "02-Zettels/Computational Graphs.md",
@@ -246,7 +248,6 @@
     "98-Attachments/computational_graph_example.png",
     "reverse-mode differentiation.md",
     "99-Templates/template.md",
-    "README.md",
     "00-Inbox/indexing, slicing, joining, matmul.md",
     "1 - Deep Learning Foundations.md",
     "99-Templates",

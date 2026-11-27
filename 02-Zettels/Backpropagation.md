@@ -8,7 +8,7 @@ Backpropagation is a machine learning concept that breaks down expressions into 
 2. turn those functions into a computational graph where inputs point to outputs until you reach the target expression
 3. starting from the output node, move towards the beginning of the graph, factoring and merging all paths which originated at that point (factoring paths)
 
-```
+```python
 w = [2,-3,-3] # assume some random weights and data
 x = [-1, -2]
 
@@ -31,3 +31,4 @@ if you instead wanted to get the derivative of all outputs with respect to one i
 - **Depends on:** [[]]
 - **Enables / Leads to:** [[]]
 - **Contrast with:** [[]]
+- **Sources:** [Colah: Calculus on Computational Graphs](https://colah.github.io/posts/2015-08-Backprop/) [read]; [CS231n: Backpropagation, Intuitions](https://cs231n.github.io/optimization-2/) [read]
