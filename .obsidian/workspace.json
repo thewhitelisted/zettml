@@ -4,11 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "3edb52702aea64f7",
+        "id": "94fd3a1547427762",
         "type": "tabs",
         "children": [
           {
-            "id": "f6b765b86f16db70",
+            "id": "5191c3cd95af85f4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02-Zettels/Backpropagation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Backpropagation"
+            }
+          }
+        ]
+      },
+      {
+        "id": "6bcb15dec23ab450",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "de5f030a95793e25",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -19,6 +39,16 @@
               },
               "icon": "lucide-file",
               "title": "MOC - Machine Learning for Granite"
+            }
+          },
+          {
+            "id": "8de914c1db7233c3",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -161,7 +191,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01-Maps/MOC - Machine Learning for Granite.md",
+                "file": "02-Zettels/Backpropagation.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -169,13 +199,24 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "cbb83c1114064dc3",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -189,9 +230,24 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a4613e8cff7c5ba6",
+  "active": "5191c3cd95af85f4",
   "lastOpenFiles": [
+    "00-Inbox/backpropogation, reverse-mode autodiff.md",
+    "02-Zettels/Backpropagation.md",
     "01-Maps/MOC - Machine Learning for Granite.md",
+    "02-Zettels/Computational Graphs.md",
+    "02-Zettels/Factoring Paths.md",
+    "98-Attachments/reverse-mode_differentiation.png",
+    "98-Attachments/forward-mode_differentiation.png",
+    "98-Attachments/comp_graph_factor.png",
+    "98-Attachments/comp_graph_derivative.png",
+    "98-Attachments/comp_graph_inputs.png",
+    "98-Attachments",
+    "98-Attachments/computational_graph_example.png",
+    "reverse-mode differentiation.md",
+    "99-Templates/template.md",
+    "README.md",
+    "00-Inbox/indexing, slicing, joining, matmul.md",
     "1 - Deep Learning Foundations.md",
     "99-Templates",
     "02-Zettels",

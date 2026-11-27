@@ -1,3 +1,6 @@
 {
-  "showRibbon": false
+  "showRibbon": false,
+  "cssTheme": "",
+  "theme": "obsidian",
+  "translucency": false
 }
