@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-Inbox/backpropogation, reverse-mode autodiff.md",
+                "file": "00-Inbox/sgd, momentum, adam.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "backpropogation, reverse-mode autodiff"
+              "title": "sgd, momentum, adam"
             }
           }
         ]
@@ -113,7 +113,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "0a3e3becb2ecab69",
@@ -191,7 +192,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01-Maps/MOC - Machine Learning for Granite.md",
+                "file": "00-Inbox/sgd, momentum, adam.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -230,13 +231,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "de5f030a95793e25",
+  "active": "5191c3cd95af85f4",
   "lastOpenFiles": [
-    "00-Inbox/backpropogation, reverse-mode autodiff.md",
+    "01-Maps/MOC - Machine Learning for Granite.md",
     "00-Inbox/sgd, momentum, adam.md",
+    "00-Inbox/backpropogation, reverse-mode autodiff.md",
     "README.md",
     "02-Zettels/Backpropagation.md",
-    "01-Maps/MOC - Machine Learning for Granite.md",
     "02-Zettels/Computational Graphs.md",
     "02-Zettels/Factoring Paths.md",
     "98-Attachments/reverse-mode_differentiation.png",

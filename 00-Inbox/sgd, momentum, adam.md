@@ -16,4 +16,5 @@ for i in range(nb_epochs):
 		params_grad = evaluate_gradient(loss_function, example, params) 
 		params = params - learning_rate * **params_grad**
 ```
-
+## momentum
+sgd has trouble navigating ravines (areas where the surface curves much more steeply in one dimension than in another, which are common around local optima)
